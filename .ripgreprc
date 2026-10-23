@@ -1,5 +1,6 @@
 --crlf
 --smart-case
+--glob-case-insensitive
 
 --colors=path:fg:cyan
 
